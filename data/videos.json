@@ -3,12 +3,12 @@
   "videos": [
     {
       "id": "5a87c5d6-0cd4-418f-adc3-dce034c377e6",
-      "title": "손오공  10",
+      "title": "손오공전  10",
       "url": "https://www.youtube.com/watch?v=Jk7de8qy6Oc",
       "category": "recommended",
       "description": "",
       "visible": true,
-      "featured": false
+      "featured": true
     },
     {
       "id": "2",
