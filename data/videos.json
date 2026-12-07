@@ -2,13 +2,13 @@
   "version": 1,
   "videos": [
     {
-      "id": "1",
-      "title": "타이탄V 35",
-      "url": "https://www.youtube.com/watch?v=QU4jYtXkmxo",
+      "id": "5a87c5d6-0cd4-418f-adc3-dce034c377e6",
+      "title": "손오공  10",
+      "url": "https://www.youtube.com/watch?v=Jk7de8qy6Oc",
       "category": "recommended",
       "description": "",
       "visible": true,
-      "featured": true
+      "featured": false
     },
     {
       "id": "2",
@@ -155,24 +155,6 @@
       "featured": false
     },
     {
-      "id": "19",
-      "title": "양산박 32",
-      "url": "https://www.youtube.com/watch?v=RI",
-      "category": "recommended",
-      "description": "",
-      "visible": false,
-      "featured": false
-    },
-    {
-      "id": "20",
-      "title": "삼국지 32",
-      "url": "https://www.youtube.com/watch?v=bHTLw",
-      "category": "recommended",
-      "description": "",
-      "visible": false,
-      "featured": false
-    },
-    {
       "id": "21",
       "title": "돌아온손오공 12",
       "url": "https://www.youtube.com/watch?v=j15SUQXnxS0",
@@ -224,15 +206,6 @@
       "category": "recommended",
       "description": "",
       "visible": true,
-      "featured": false
-    },
-    {
-      "id": "27",
-      "title": "바다야  50",
-      "url": "https://www.youtube.com/watch?v=XAg",
-      "category": "recommended",
-      "description": "",
-      "visible": false,
       "featured": false
     },
     {
